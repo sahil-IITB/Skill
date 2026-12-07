@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <div>
+            <label for="username">Username : </label>
+            <input type="text" id="username">
+        </div>
+        <div>
+            <label for="email">Email : </label>
+            <input type="email" id="email">
+        </div>
+        <div>
+            <label for="textarea">Message : </label>
+            <textarea name="" id="textarea" cols="30" rows="10"></textarea>
+        </div>
+        <div>
+            <input type="submit" value="Submit"></input>
+        </div>
+    </form>
+
+    <hr>
+
+    <form action="">
+        <div>
+            <label for="password">Password : </label>
+            <input type="password" id="password">
+        </div>
+        <br>
+        <div>
+            <label for="number">Number </label>
+            <input type="number" id="number" max="5" min="1">
+        </div>
+        <br>
+        <div>
+            <label for="gender">Gender </label>
+            <input type="radio" name="gender" id="gender" value="Male">Male
+            <input type="radio" name="gender" id="gender" value="Female">Female
+        </div>
+        <br>
+        <div>
+            <label for="hobbies">Hobbies </label>
+            <input type="checkbox" name="hobbies" value="music">Music
+            <input type="checkbox" name="hobbies" value="dance">Dance
+        </div>
+        <br>
+        <div>
+            <label for="country">Country</label>
+            <select name="country" id="country">
+                <option value="USA">USA</option>
+                <option value="India">India</option>
+                <option value="Canada">Canada</option>
+                <option value="UK">UK</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="country">select a country</label>
+            <input type="text" id="country" name="country" list="countries">
+            <datalist id="countries">
+                <option value="USA">USA</option>
+                <option value="India">India</option>
+                <option value="Canada">Canada</option>
+                <option value="UK">UK</option>
+            </datalist>
+        </div>
+        <br>
+        <div>
+            <label for="file">Select a file</label>
+            <input type="file" name="file">
+        </div>
+        <br>
+        <div>
+            <label for="range">Range : </label>
+            <input type="range" name="volume" min="0" max="100" value="50">
+        </div>
+        <br>
+        <div>
+            <label for="birthdate">Birth Date : </label>
+            <input type="date" name="birthdate"  >
+        </div>
+        <br>
+        <div>
+            <label for="time">Appointment Time</label>
+            <input type="time" name="time">
+        </div>
+        <br>
+        <div>
+            <label for="color">Color</label>
+            <input type="color" name="color">
+        </div>
+        <br>
+        <div>
+            <label for="website">Website</label>
+            <input type="url" name="website" placeholder="Enter Url">
+        </div>
+        <br>
+        <div>
+            <label for="search">Search</label>
+            <input type="search" name="search" placeholder="search...">
+        </div>
+        <br>
+        <div>
+            <label for="week">Week</label>
+            <input type="week" name="week" value="">
+        </div>
+        <br>
+        <div>
+            <label for="month">Month</label>
+            <input type="month" name="month">
+        </div>
+    </form>
+
+    <hr style="border: 4px solid black">
+
+    <form action="">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <div>
+                <label for="username">Username : </label>
+                <input type="text" id="username">
+            </div>
+            <br>
+            <div>
+                <label for="email">Email : </label>
+                <input type="email" id="email">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

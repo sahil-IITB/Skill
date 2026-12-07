@@ -1,0 +1,13 @@
+{
+  "name": "typescript-project-2",
+  "version": "1.0.0",
+  
+  "scripts": {
+    "test": "",
+    "start": "parcel ./index.html"
+  },
+  "private": true,
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}

@@ -1,0 +1,8 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+// @ts-ignore
+function sum(a, b) {
+    return a + b;
+}
+console.log(sum(1, 2));
+//# sourceMappingURL=sum.js.map

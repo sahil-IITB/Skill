@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tic-Tac-Toe Game</title>
+</head>
+<body>
+    <header>
+        <h1><span id="red">Tic</span> <span id="blue">Tac</span> Toe</h1>
+    </header>
+
+    <div class="msg-container">
+        <p id="msg">Start Game</p>
+    </div>
+
+
+    <main>
+        <div class="container">
+            <div class="xScore">
+                <p>Player X</p>
+                <p id="xScore">0</p>
+            </div>
+
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+            
+            <div class="oScore">
+                <p>Player O</p>
+                <p id="oScore">0</p>
+            </div>
+        </div>
+
+        <div class="options">
+            <button id="reset-btn">Reset Button</button>
+            <button id="new-btn">New Game</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.GeneratedMSBuildEditorConfig.editorconfig
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.AssemblyInfoInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.AssemblyInfo.cs
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.csproj.CoreCompileInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/bin/Debug/net10.0/Problem 9
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/bin/Debug/net10.0/Problem 9.deps.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/bin/Debug/net10.0/Problem 9.runtimeconfig.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/bin/Debug/net10.0/Problem 9.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/bin/Debug/net10.0/Problem 9.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/refint/Problem 9.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/Problem 9.genruntimeconfig.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 1/Problem 9/obj/Debug/net10.0/ref/Problem 9.dll
