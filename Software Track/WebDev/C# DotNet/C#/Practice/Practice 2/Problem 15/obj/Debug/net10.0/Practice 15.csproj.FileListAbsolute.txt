@@ -1,0 +1,29 @@
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/bin/Debug/net10.0/Practice 15
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/bin/Debug/net10.0/Practice 15.deps.json
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/bin/Debug/net10.0/Practice 15.runtimeconfig.json
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/bin/Debug/net10.0/Practice 15.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/bin/Debug/net10.0/Practice 15.pdb
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.GeneratedMSBuildEditorConfig.editorconfig
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.AssemblyInfoInputs.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.AssemblyInfo.cs
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.csproj.CoreCompileInputs.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/refint/Practice 15.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.pdb
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/Practice 15.genruntimeconfig.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 15/obj/Debug/net10.0/ref/Practice 15.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.GeneratedMSBuildEditorConfig.editorconfig
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.AssemblyInfoInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.AssemblyInfo.cs
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.csproj.CoreCompileInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.sourcelink.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/refint/Practice 15.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/bin/Debug/net10.0/Practice 15
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/bin/Debug/net10.0/Practice 15.deps.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/bin/Debug/net10.0/Practice 15.runtimeconfig.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/bin/Debug/net10.0/Practice 15.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/bin/Debug/net10.0/Practice 15.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/Practice 15.genruntimeconfig.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 2/Problem 15/obj/Debug/net10.0/ref/Practice 15.dll

@@ -1,0 +1,15 @@
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/bin/Debug/net10.0/Problem 3
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/bin/Debug/net10.0/Problem 3.deps.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/bin/Debug/net10.0/Problem 3.runtimeconfig.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/bin/Debug/net10.0/Problem 3.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/bin/Debug/net10.0/Problem 3.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.GeneratedMSBuildEditorConfig.editorconfig
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.AssemblyInfoInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.AssemblyInfo.cs
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.csproj.CoreCompileInputs.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.sourcelink.json
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/refint/Problem 3.dll
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.pdb
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/Problem 3.genruntimeconfig.cache
+/home/sahil/Skill/Software Track/WebDev/C# DotNet/C#/Practice/Practice 4/Problem 3/obj/Debug/net10.0/ref/Problem 3.dll

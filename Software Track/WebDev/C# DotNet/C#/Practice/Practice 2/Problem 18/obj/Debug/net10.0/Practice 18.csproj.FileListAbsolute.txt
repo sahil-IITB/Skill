@@ -1,0 +1,14 @@
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/bin/Debug/net10.0/Practice 18
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/bin/Debug/net10.0/Practice 18.deps.json
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/bin/Debug/net10.0/Practice 18.runtimeconfig.json
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/bin/Debug/net10.0/Practice 18.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/bin/Debug/net10.0/Practice 18.pdb
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.GeneratedMSBuildEditorConfig.editorconfig
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.AssemblyInfoInputs.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.AssemblyInfo.cs
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.csproj.CoreCompileInputs.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/refint/Practice 18.dll
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.pdb
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/Practice 18.genruntimeconfig.cache
+/home/sahil/Esyasoft Training Batch 1/Full Stack/C#/Methods, Collections, LINQ/Practice 18/obj/Debug/net10.0/ref/Practice 18.dll
