@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DatabaseConfiguration")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2f79212b12ec7aaed06ccc6936f2b4d5533ceb0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3db4a566e9f942d3f2ae2cac5d5150bfe7aae469")]
 [assembly: System.Reflection.AssemblyProductAttribute("DatabaseConfiguration")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DatabaseConfiguration")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
