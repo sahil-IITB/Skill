@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ShoppingApplication/1.0.0": {
+        "runtime": {
+          "ShoppingApplication.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ShoppingApplication/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
