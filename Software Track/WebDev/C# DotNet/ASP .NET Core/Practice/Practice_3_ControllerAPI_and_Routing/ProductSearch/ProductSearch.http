@@ -1,0 +1,57 @@
+@ProductSearch_HostAddress = http://localhost:5014
+
+### 1. Get all products - 200 OK
+GET {{ProductSearch_HostAddress}}/api/product
+Accept: application/json
+
+### 2. Get product by valid ID - 200 OK
+GET {{ProductSearch_HostAddress}}/api/product/1
+Accept: application/json
+
+### 3. Get product by nonexistent ID - 404 Not Found
+GET {{ProductSearch_HostAddress}}/api/product/999
+
+### 4. Get product by negative ID - 404 Not Found
+GET {{ProductSearch_HostAddress}}/api/product/-1
+
+### 5. Get product by invalid ID type - 404 Not Found
+GET {{ProductSearch_HostAddress}}/api/product/abc
+
+### 6. Search Electronics - 200 OK (4 products)
+GET {{ProductSearch_HostAddress}}/api/product/search?category=Electronics
+
+### 7. Search Furniture - 200 OK (2 products)
+GET {{ProductSearch_HostAddress}}/api/product/search?category=Furniture
+
+### 8. Search Stationery - 200 OK (2 products)
+GET {{ProductSearch_HostAddress}}/api/product/search?category=Stationery
+
+### 9. Search Footwear - 200 OK (2 products)
+GET {{ProductSearch_HostAddress}}/api/product/search?category=Footwear
+
+### 10. Lowercase category - 200 OK
+GET {{ProductSearch_HostAddress}}/api/product/search?category=electronics
+
+### 11. Uppercase category - 200 OK
+GET {{ProductSearch_HostAddress}}/api/product/search?category=FURNITURE
+
+### 12. Mixed case category - 200 OK
+GET {{ProductSearch_HostAddress}}/api/product/search?category=ElEcTrOnIcS
+
+### 13. Invalid category - 400 Bad Request
+GET {{ProductSearch_HostAddress}}/api/product/search?category=Clothing
+
+### 14. Empty category - 400 Bad Request
+GET {{ProductSearch_HostAddress}}/api/product/search?category=
+
+### 15. Missing query parameter - 400 Bad Request
+GET {{ProductSearch_HostAddress}}/api/product/search
+
+### 16. Whitespace category - 400 Bad Request
+GET {{ProductSearch_HostAddress}}/api/product/search?category=%20%20
+
+### 17. Wrong query parameter name - 400 Bad Request
+GET {{ProductSearch_HostAddress}}/api/product/search?name=Electronics
+
+### 18. Unsupported HTTP method - 405 Method Not Allowed
+POST {{ProductSearch_HostAddress}}/api/product

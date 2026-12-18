@@ -1,0 +1,104 @@
+@LibraryManagement_HostAddress = http://localhost:5015
+
+### 1. Get all books - 200 OK
+GET {{LibraryManagement_HostAddress}}/api/book
+Accept: application/json
+
+### 2. Get book by valid ID - 200 OK
+GET {{LibraryManagement_HostAddress}}/api/book/1
+Accept: application/json
+
+### 3. Get nonexistent book - 404 Not Found
+GET {{LibraryManagement_HostAddress}}/api/book/999
+
+### 4. Get book with invalid ID type - 404 Not Found
+GET {{LibraryManagement_HostAddress}}/api/book/abc
+
+### 5. Add a new book - 201 Created
+POST {{LibraryManagement_HostAddress}}/api/book
+Content-Type: application/json
+
+{
+  "title": "The Martian",
+  "author": "Andy Weir",
+  "price": 499.99,
+  "isAvailable": true
+}
+
+### 6. Add book with empty title - 400 Bad Request
+POST {{LibraryManagement_HostAddress}}/api/book
+Content-Type: application/json
+
+{
+  "title": "",
+  "author": "Andy Weir",
+  "price": 499.99,
+  "isAvailable": true
+}
+
+### 7. Add book with empty author - 400 Bad Request
+POST {{LibraryManagement_HostAddress}}/api/book
+Content-Type: application/json
+
+{
+  "title": "The Martian",
+  "author": "",
+  "price": 499.99,
+  "isAvailable": true
+}
+
+### 8. Add book with empty body object - 400 Bad Request
+POST {{LibraryManagement_HostAddress}}/api/book
+Content-Type: application/json
+
+{}
+
+### 9. Verify newly created book - 200 OK
+GET {{LibraryManagement_HostAddress}}/api/book/11
+
+### 10. Mark book as unavailable - 200 OK
+PUT {{LibraryManagement_HostAddress}}/api/book/1/availability
+Content-Type: application/json
+
+{
+  "isAvailable": false
+}
+
+### 11. Verify updated availability - 200 OK
+GET {{LibraryManagement_HostAddress}}/api/book/1
+
+### 12. Mark book as available - 200 OK
+PUT {{LibraryManagement_HostAddress}}/api/book/1/availability
+Content-Type: application/json
+
+{
+  "isAvailable": true
+}
+
+### 13. Update nonexistent book - 404 Not Found
+PUT {{LibraryManagement_HostAddress}}/api/book/999/availability
+Content-Type: application/json
+
+{
+  "isAvailable": false
+}
+
+### 14. Invalid availability data type - 400 Bad Request
+PUT {{LibraryManagement_HostAddress}}/api/book/1/availability
+Content-Type: application/json
+
+{
+  "isAvailable": "invalid"
+}
+
+### 15. Delete existing book - 204 No Content
+DELETE {{LibraryManagement_HostAddress}}/api/book/11
+
+### 16. Verify deleted book - 404 Not Found
+GET {{LibraryManagement_HostAddress}}/api/book/11
+
+### 17. Delete already deleted book - 404 Not Found
+DELETE {{LibraryManagement_HostAddress}}/api/book/11
+
+### 18. Delete nonexistent book - 404 Not Found
+DELETE {{LibraryManagement_HostAddress}}/api/book/999

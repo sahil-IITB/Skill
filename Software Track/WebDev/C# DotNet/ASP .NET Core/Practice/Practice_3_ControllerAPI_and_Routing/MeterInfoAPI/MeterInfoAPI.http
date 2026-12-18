@@ -1,0 +1,320 @@
+# Start with a fresh API process and run in order so the first meter has ID 1.
+# For error responses, check application/problem+json, title and status.
+@baseUrl = http://localhost:5000/api/meters
+
+### 1. Get All Meters (200 OK)
+GET {{baseUrl}}
+Accept: application/json
+
+
+### 2. Add Valid Meter (201 Created)
+# Check the Location header and the generated ID in the body.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-123456",
+  "meterName": "Home Meter",
+  "reading": 1250.50,
+  "meterType": "Domestic",
+  "installationDate": "2025-01-15",
+  "email": "sahil@example.com"
+}
+
+
+### 3. Add Another Valid Meter (201 Created)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-654321",
+  "meterName": "Office Meter",
+  "reading": 3500,
+  "meterType": "Commercial",
+  "installationDate": "2024-05-20",
+  "email": "office@example.com"
+}
+
+
+### 4. Get All Meters After Adding (200 OK)
+GET {{baseUrl}}
+Accept: application/json
+
+
+### 5. Get Meter By ID (200 OK)
+GET {{baseUrl}}/1
+Accept: application/json
+
+
+### 6. Get Non-Existing Meter (404 Not Found)
+# Check ProblemDetails for the missing ID in detail and the request path in instance.
+GET {{baseUrl}}/999
+
+
+### 7. Edit Existing Meter (204 No Content)
+PUT {{baseUrl}}/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "serialNumber": "MTR-123456",
+  "meterName": "Updated Home Meter",
+  "reading": 2500.75,
+  "meterType": "Domestic",
+  "installationDate": "2025-01-15",
+  "email": "updated@example.com"
+}
+
+
+### 8. Verify Updated Meter (200 OK)
+GET {{baseUrl}}/1
+
+
+### 9. Edit Non-Existing Meter (404 Not Found)
+# Check ProblemDetails for the missing ID in detail and the request path in instance.
+PUT {{baseUrl}}/999
+Content-Type: application/json
+
+{
+  "id": 999,
+  "serialNumber": "MTR-111111",
+  "meterName": "Unknown Meter",
+  "reading": 500,
+  "meterType": "Domestic"
+}
+
+
+### 10. Route ID and Body ID Mismatch (400 Bad Request)
+# Check errors.id for the route mismatch.
+PUT {{baseUrl}}/1
+Content-Type: application/json
+
+{
+  "id": 2,
+  "serialNumber": "MTR-123456",
+  "meterName": "Home Meter",
+  "reading": 500,
+  "meterType": "Domestic"
+}
+
+
+### 11. Invalid Serial Number (400 Bad Request)
+# Check ValidationProblemDetails.errors for SerialNumber.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-123",
+  "meterName": "Home Meter",
+  "reading": 100,
+  "meterType": "Domestic"
+}
+
+
+### 12. Missing Required Fields (400 Bad Request)
+# Check ValidationProblemDetails.errors for SerialNumber, MeterName and MeterType.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{}
+
+
+### 13. Meter Name Less Than 3 Characters (400 Bad Request)
+# Check ValidationProblemDetails.errors for MeterName.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-111111",
+  "meterName": "AB",
+  "reading": 100,
+  "meterType": "Domestic"
+}
+
+
+### 14. Negative Reading (400 Bad Request)
+# Check ValidationProblemDetails.errors for Reading.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-222222",
+  "meterName": "Home Meter",
+  "reading": -100,
+  "meterType": "Domestic"
+}
+
+
+### 15. Reading Greater Than Maximum (400 Bad Request)
+# Check ValidationProblemDetails.errors for Reading.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-333333",
+  "meterName": "Home Meter",
+  "reading": 100001,
+  "meterType": "Domestic"
+}
+
+
+### 16. Missing Meter Type (400 Bad Request)
+# Check ValidationProblemDetails.errors for MeterType.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-444444",
+  "meterName": "Home Meter",
+  "reading": 100
+}
+
+
+### 17. Future Installation Date (400 Bad Request)
+# Check ValidationProblemDetails.errors for InstallationDate.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-555555",
+  "meterName": "Home Meter",
+  "reading": 100,
+  "meterType": "Domestic",
+  "installationDate": "2099-12-31"
+}
+
+
+### 18. Invalid Email Address (400 Bad Request)
+# Check ValidationProblemDetails.errors for Email.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-666666",
+  "meterName": "Home Meter",
+  "reading": 100,
+  "meterType": "Domestic",
+  "email": "invalidemail"
+}
+
+
+### 19. Multiple Validation Errors (400 Bad Request)
+# Check ValidationProblemDetails.errors for all six invalid fields.
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "ABC",
+  "meterName": "AB",
+  "reading": -500,
+  "meterType": "",
+  "installationDate": "2099-01-01",
+  "email": "wrong-email"
+}
+
+
+### 20. Minimum Reading Boundary (201 Created)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-777777",
+  "meterName": "Minimum Meter",
+  "reading": 0,
+  "meterType": "Domestic"
+}
+
+
+### 21. Maximum Reading Boundary (201 Created)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-888888",
+  "meterName": "Maximum Meter",
+  "reading": 100000,
+  "meterType": "Commercial"
+}
+
+
+### 22. Invalid Route Parameter (404 Not Found)
+# The integer route does not match. This 404 may have an empty body.
+GET {{baseUrl}}/abc
+
+
+### 23. Invalid update (400 Bad Request)
+# Check errors.Reading and errors.Email. The saved meter should stay unchanged.
+PUT {{baseUrl}}/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "serialNumber": "MTR-123456",
+  "meterName": "Home Meter",
+  "reading": -1,
+  "meterType": "Domestic",
+  "email": "invalid"
+}
+
+### 24. Verify rejected update (200 OK)
+# Compare the response with request 8.
+GET {{baseUrl}}/1
+
+### 25. Delete Existing Meter (204 No Content)
+DELETE {{baseUrl}}/1
+
+
+### 26. Verify Deleted Meter (404 Not Found)
+# Check ProblemDetails for the missing ID in detail and the request path in instance.
+GET {{baseUrl}}/1
+
+
+### 27. Delete Non-Existing Meter (404 Not Found)
+# Check ProblemDetails for the missing ID in detail and the request path in instance.
+DELETE {{baseUrl}}/999
+
+
+### 28. Get Remaining Meters (200 OK)
+GET {{baseUrl}}
+
+### 29. Electric meter with reading 500 (400 Bad Request)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-900029",
+  "meterName": "Test Meter",
+  "reading": 500,
+  "meterType": "Electric"
+}
+
+
+### 30. Commercial meter with reading 100 (400 Bad Request)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-900030",
+  "meterName": "Test Meter",
+  "reading": 100,
+  "meterType": "Commercial"
+}
+
+
+### 31. Commercial meter with reading 101 (201 Created)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "serialNumber": "MTR-900031",
+  "meterName": "Test Meter",
+  "reading": 101,
+  "meterType": "Commercial"
+}
+
+
+### 32. Optional local exception test (500 Internal Server Error)
+# Run separately with a temporary exception in GetAll. Normally this returns 200.
+# Check for ProblemDetails with status 500 and no stack trace or internal details.
+GET {{baseUrl}}
+Accept: application/json

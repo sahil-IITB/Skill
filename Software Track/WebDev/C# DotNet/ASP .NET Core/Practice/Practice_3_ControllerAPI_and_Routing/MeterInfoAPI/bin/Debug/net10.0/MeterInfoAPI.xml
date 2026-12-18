@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MeterInfoAPI</name>
+    </assembly>
+    <members>
+        <member name="T:MeterInfoAPI.Controllers.MeterInfoController">
+            <summary>Manages meters stored in memory for the lifetime of the application.</summary>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.#ctor(FluentValidation.IValidator{MeterInfoAPI.Models.MeterInfo})">
+            <summary>Creates the meter controller.</summary>
+            <param name="validator">Validates meters before creation and replacement.</param>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.GetAll">
+            <summary>List all meters.</summary>
+            <returns>Returns all meters, or an empty array if none exist.</returns>
+            <response code="200">Returns all meters, or an empty array if none exist.</response>
+            <response code="500">An unexpected server error occurred.</response>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.GetById(System.Int32)">
+            <summary>Get a meter by ID.</summary>
+            <param name="id">The numeric ID assigned when the meter was created.</param>
+            <returns>Returns the requested meter.</returns>
+            <response code="200">Returns the requested meter.</response>
+            <response code="404">No meter has the requested ID.</response>
+            <response code="500">An unexpected server error occurred.</response>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.Add(MeterInfoAPI.Models.MeterInfo)">
+            <summary>Create a meter.</summary>
+            <param name="meter">The meter to create. The server assigns its ID.</param>
+            <returns>Returns the created meter and its URL in the Location header.</returns>
+            <response code="201">Returns the created meter and its URL in the Location header.</response>
+            <response code="400">The request body is invalid.</response>
+            <response code="500">An unexpected server error occurred.</response>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.Edit(System.Int32,MeterInfoAPI.Models.MeterInfo)">
+            <summary>Replace an existing meter.</summary>
+            <param name="id">The numeric ID of the meter to replace.</param>
+            <param name="meter">The full replacement. Omit the ID or use the route ID. Omitted optional fields reset to their defaults.</param>
+            <returns>The meter was replaced.</returns>
+            <response code="204">The meter was replaced.</response>
+            <response code="400">The request body is invalid or its ID conflicts with the route ID.</response>
+            <response code="404">No meter has the requested ID.</response>
+            <response code="500">An unexpected server error occurred.</response>
+        </member>
+        <member name="M:MeterInfoAPI.Controllers.MeterInfoController.Delete(System.Int32)">
+            <summary>Delete a meter.</summary>
+            <param name="id">The numeric ID of the meter to delete.</param>
+            <returns>The meter was deleted.</returns>
+            <response code="204">The meter was deleted.</response>
+            <response code="404">No meter has the requested ID.</response>
+            <response code="500">An unexpected server error occurred.</response>
+        </member>
+        <member name="T:MeterInfoAPI.Models.MeterInfo">
+            <summary>A meter and its current reading.</summary>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.ID">
+            <summary>Server-assigned numeric identifier.</summary>
+            <example>1</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.SerialNumber">
+            <summary>Required. Use MTR- followed by exactly six digits.</summary>
+            <example>MTR-123456</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.MeterName">
+            <summary>Required. Use at least three characters.</summary>
+            <example>Home Meter</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.Reading">
+            <summary>Current reading from 0 through 100000, inclusive. Commercial readings must exceed 100.</summary>
+            <example>1250.50</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.MeterType">
+            <summary>Required. Use Domestic or Commercial (case-sensitive).</summary>
+            <example>Domestic</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.InstallationDate">
+            <summary>Optional installation date. It cannot be later than today on the server.</summary>
+            <example>2025-01-15T00:00:00</example>
+        </member>
+        <member name="P:MeterInfoAPI.Models.MeterInfo.Email">
+            <summary>Optional contact email address.</summary>
+            <example>sahil@example.com</example>
+        </member>
+        <member name="T:MeterInfoAPI.ValidationAttributes.NotFutureDate">
+            <summary>Checks that an optional date is today or earlier.</summary>
+        </member>
+        <member name="M:MeterInfoAPI.ValidationAttributes.NotFutureDate.IsValid(System.Object)">
+            <summary>Compares the calendar date with the server’s local date.</summary>
+            <param name="value">The value to validate.</param>
+            <returns>True for null or a DateTime on or before today.</returns>
+        </member>
+        <member name="T:MeterInfoAPI.Validators.MeterInfoValidator">
+            <summary>Validates meter details for POST and PUT requests.</summary>
+        </member>
+        <member name="M:MeterInfoAPI.Validators.MeterInfoValidator.#ctor">
+            <summary>Defines the rules for meter identifiers, readings and contact details.</summary>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

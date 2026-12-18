@@ -1,0 +1,37 @@
+@EmployeeManagement_HostAddress = http://localhost:5064
+
+### Get all employees
+GET {{EmployeeManagement_HostAddress}}/api/employee
+Accept: application/json
+
+### Get employee by ID
+GET {{EmployeeManagement_HostAddress}}/api/employee/1
+Accept: application/json
+
+### Get nonexistent employee
+GET {{EmployeeManagement_HostAddress}}/api/employee/999
+
+### Add employee
+POST {{EmployeeManagement_HostAddress}}/api/employee
+Content-Type: application/json
+
+{
+  "name": "Sahil Kumar",
+  "department": "IT",
+  "salary": 75000,
+  "isActive": true
+}
+
+### Update employee
+PUT {{EmployeeManagement_HostAddress}}/api/employee/1
+Content-Type: application/json
+
+{
+  "name": "Rahul Sharma",
+  "department": "Finance",
+  "salary": 90000,
+  "isActive": true
+}
+
+### Delete employee
+DELETE {{EmployeeManagement_HostAddress}}/api/employee/2
