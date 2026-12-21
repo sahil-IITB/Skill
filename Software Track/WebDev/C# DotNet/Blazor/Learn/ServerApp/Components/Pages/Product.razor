@@ -1,0 +1,11 @@
+<div class="card">
+    <h3>Product Name : @ProductName</h3>
+    <p>Price : @Price</p>
+</div>
+
+@code{
+    [Parameter]
+    public string? ProductName {get; set;}
+    [Parameter]
+    public decimal Price {get; set;}
+}

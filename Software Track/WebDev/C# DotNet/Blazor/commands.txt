@@ -1,0 +1,19 @@
+# Blazor Web App
+dotnet new blazor -n MyBlazorApp
+
+# Blazor Web App with Interactive Server on every page
+dotnet new blazor -n ServerApp --interactivity Server --all-interactive
+
+# Standalone Blazor WebAssembly
+dotnet new blazorwasm -n MyWasmApp
+
+# Run the Blazor Web App
+cd MyBlazorApp
+dotnet watch
+
+# Run ServerApp from the workspace root with Hot Reload
+cd Learn/ServerApp
+dotnet watch
+
+# For HTTPS, use this instead of dotnet watch
+dotnet watch --launch-profile https
