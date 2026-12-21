@@ -1,4 +1,5 @@
 ﻿@page "/"
+@inject NavigationManager Navigation
 
 <PageTitle>Parent Component</PageTitle>
 
@@ -18,4 +19,59 @@
     </Content>
 </CustomCard> *@
 
-<EventHandles></EventHandles>
+@* <EventHandles></EventHandles> *@
+
+@* <EventCallback OnMessageChanged="HandleMessage"></EventCallback>
+
+<p>Message : @Message</p>
+
+@code{
+    private string Message = "";
+
+    private void HandleMessage(string value)
+    {
+        Message = value;
+    }
+} *@
+
+@* <ComponentReference @ref="componentReference"></ComponentReference>
+
+<button @onclick="update">Update</button>
+
+@code{
+    private ComponentReference? componentReference;
+
+    public void update()
+    {
+        componentReference?.ChangeMessage();
+    }
+} *@
+
+
+@* <Lifecycle></Lifecycle> *@
+@* <hr>
+<Lifecycle ProductName="Product 1"></Lifecycle> *@
+
+@* <h1>Pass Data to Route</h1>
+
+<h3>1.Single Route Parameter</h3>
+<p><a href="/product/101/phone">Open using parameter</a></p>
+
+<h3>2.Query String Parameter</h3>
+<p><a href="/parameter-query?id=100&name=computer">Open using Query</a></p> *@
+
+
+@* <h1>Navigate to another route</h1>
+<p>Click button to navigate to the details route</p>
+
+<button @onclick="OpenDetails">Navigate</button>
+
+@code{
+    private void OpenDetails()
+    {
+        Navigation.NavigateTo("/employee-details");
+    }
+} *@
+
+
+

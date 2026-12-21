@@ -1,0 +1,13 @@
+@page "/product/{id:int}/{name}"
+
+<h1>Product Details by ID</h1>
+
+<p>Product ID : @ID</p>
+<p>Product Name : @Name</p>
+
+@code{
+    [Parameter]
+    public int ID {get;set;}
+    [Parameter]
+    public string? Name{get; set;}
+}

@@ -27,6 +27,14 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9BcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/AboutUs.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BYm91dFVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentReference.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRSZWZlcmVuY2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Counter.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db3VudGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
@@ -39,8 +47,16 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9DdXN0b21DYXJkLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EmployeeDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FbXBsb3llZURldGFpbHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventCallback.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FdmVudENhbGxiYWNrLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventHandles.razor]
@@ -49,6 +65,14 @@ build_metadata.AdditionalFiles.CssScope =
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ib21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Lifecycle.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9MaWZlY3ljbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Mb2dpbi5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ModelBinding.razor]
@@ -67,8 +91,20 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Qcm9kdWN0LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/RouterParameter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0ZXJQYXJhbWV0ZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/RouterParameterQuery.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0ZXJQYXJhbWV0ZXJRdWVyeS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/SharedComponent.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9TaGFyZWRDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/StudentRegistrationFrom.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9TdHVkZW50UmVnaXN0cmF0aW9uRnJvbS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/StudentSummary.razor]

@@ -84,3 +84,11 @@
 /home/sahil/Skill/Software Track/WebDev/C# DotNet/Blazor/Learn/ServerApp/obj/Debug/net10.0/ServerApp.pdb
 /home/sahil/Skill/Software Track/WebDev/C# DotNet/Blazor/Learn/ServerApp/obj/Debug/net10.0/ServerApp.genruntimeconfig.cache
 /home/sahil/Skill/Software Track/WebDev/C# DotNet/Blazor/Learn/ServerApp/obj/Debug/net10.0/ref/ServerApp.dll
+/tmp/tmp.jGpljPmoAW/appsettings.Development.json
+/tmp/tmp.jGpljPmoAW/appsettings.json
+/tmp/tmp.jGpljPmoAW/ServerApp.staticwebassets.runtime.json
+/tmp/tmp.jGpljPmoAW/ServerApp.staticwebassets.endpoints.json
+/tmp/tmp.jGpljPmoAW/ServerApp.deps.json
+/tmp/tmp.jGpljPmoAW/ServerApp.runtimeconfig.json
+/tmp/tmp.jGpljPmoAW/ServerApp.dll
+/tmp/tmp.jGpljPmoAW/ServerApp.pdb

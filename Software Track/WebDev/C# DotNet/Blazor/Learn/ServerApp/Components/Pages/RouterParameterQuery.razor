@@ -1,0 +1,19 @@
+@page "/parameter-query"
+
+<PageTitle>Parameter Query</PageTitle>
+
+<h1>Query String</h1>
+
+<p>ID : @ID</p>
+<p>Name : @Name</p>
+
+<a href="/">Back to home</a>
+
+@* /product?id=101&name=computer *@
+
+@code{
+    [SupplyParameterFromQuery(Name="id")]
+    public int? ID {get; set;}
+    [SupplyParameterFromQuery(Name="name")]
+    public string? Name {get; set;}
+}

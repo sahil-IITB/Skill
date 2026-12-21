@@ -1,0 +1,84 @@
+@page "/student-registration"
+@using ServerApp.Models
+
+<PageTitle>Student Registration</PageTitle>
+
+<h1>Student Registration</h1>
+
+<div>
+    <EditForm Model="@student" OnValidSubmit="@HandleValidSubmission">
+        <DataAnnotationsValidator></DataAnnotationsValidator>
+        <ValidationSummary></ValidationSummary>
+
+        <div>
+            <label for="name">Name : </label>
+            <InputText id="name" @bind-Value="student.Name"></InputText>
+            <ValidationMessage For="@(() => student.Name)"></ValidationMessage>
+        </div>
+        
+        <div>
+            <label for="email">Email : </label>
+            <InputText id="email" @bind-Value="student.Email"></InputText>
+            <ValidationMessage For="@(() => student.Email)"></ValidationMessage>
+        </div>
+
+        <div>
+            <label for="age">Age : </label>
+            <InputNumber id="age" @bind-Value="student.Age"></InputNumber>
+            <ValidationMessage For="@(() => student.Age)"></ValidationMessage>
+        </div>
+
+        <div>
+            <label for="course">Course : </label>
+            <InputSelect id="course" @bind-Value="student.Course">
+                <option value="">--Select Option --</option>
+                <option value="Blazor">Blazor</option>
+                <option value="C#">C#</option>
+            </InputSelect>
+            <ValidationMessage For="@(() => student.Course)"></ValidationMessage>
+        </div>
+
+        <div>
+            <label for="enrolled">Enrolled : </label>
+            <InputCheckbox id="enrolled" @bind-Value="student.IsEnrolled"></InputCheckbox>
+            <ValidationMessage For="@(() => student.IsEnrolled)"></ValidationMessage>
+        </div>
+
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </EditForm>
+</div>
+
+
+@if(submittedStudent is not null)
+{
+    <div>
+        <h3>Submitted Student Details</h3>
+        <p><strong>Name : @submittedStudent.Name</strong></p>
+        <p><strong>Email : @submittedStudent.Email</strong></p>
+        <p><strong>Age : @submittedStudent.Age</strong></p>
+        <p><strong>Course : @submittedStudent.Course</strong></p>
+        <p><strong>Enrolled : @(submittedStudent.IsEnrolled ? "Enrolled" : "Not Enrolled")</strong></p>
+    </div>
+}
+
+@code{
+    private Student student = new();
+    private Student? submittedStudent;
+    
+    private void HandleValidSubmission()
+    {
+        submittedStudent = new Student
+        {
+            Name=student.Name,
+            Age=student.Age,
+            Course=student.Course,
+            Email=student.Email,
+            IsEnrolled=student.IsEnrolled
+        };
+    }
+
+
+}

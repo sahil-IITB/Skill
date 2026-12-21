@@ -1,0 +1,19 @@
+@page "/employee-details"
+@inject NavigationManager Navigation
+
+
+<div>
+    <button @onclick="LogOut">Log-out</button>
+</div>
+
+<h3>Employee Details</h3>
+<p><strong>@Navigation.BaseUri</strong></p>
+<p><strong>@Navigation.Uri</strong></p>
+
+
+@code{
+    private void LogOut()
+    {
+        Navigation.NavigateTo("/", forceLoad:true);
+    }
+}

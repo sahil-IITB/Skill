@@ -1,0 +1,10 @@
+<h3>@message</h3>
+
+@code{
+    private string? message = "Initial Message";
+    public void ChangeMessage()
+    {
+        message = "Message Updated";
+        StateHasChanged();
+    }
+}
