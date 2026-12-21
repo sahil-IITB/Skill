@@ -1,0 +1,67 @@
+@page "/model-binding"
+@using ServerApp.Models
+
+<PageTitle>Model Binding</PageTitle>
+
+<section>
+    <h2>Student Name : </h2>
+    <label for="StudentName"> Student Name : </label>
+    <input type="text" @bind="student.Name" @bind:event="oninput">
+</section>
+
+<section>
+    <h2>Student Age : </h2>
+    <label for="StudentAge">Student Age : </label>
+    <input type="number" @bind="student.Age" @bind:event="oninput">
+</section>
+
+<section>
+    <h2>Email : </h2>
+    <label for="StudentEmail">Student Email : </label>
+    <input type="email" @bind="student.Email" @bind:event="oninput">
+</section>
+
+
+<section>
+    <h2>Course : </h2>
+    <label for="Course">Course : </label>
+    <select @bind="student.Course">
+        <option value="">--Select Course--</option>
+        <option value="Blazor">Blazor</option>
+        <option value="C#">C#</option>
+    </select>
+</section>
+
+
+<section>
+    <h2>Enrollment Status : </h2>
+    <label>
+        <input type="checkbox" @bind="student.IsEnrolled">
+        Currently Enrolled
+    </label>
+</section>
+
+<section>
+    <button @onclick="SubmitStudent">Submit Button</button>
+    <p>@Message</p>
+</section>
+
+<section>
+    <h2>Model Preview</h2>
+    <p><strong>Name : </strong>@student.Name</p>
+    <p><strong>Age : </strong>@student.Age</p>
+    <p><strong>Email : </strong>@student.Email</p>
+    <p><strong>Course : </strong>@student.Course</p>
+    <p><strong>Enrolled : </strong>@(student.IsEnrolled ? "Enrolled" : "Not Enrolled")</p>
+</section>
+
+@code{
+    private Student student = new();
+
+    private string? Message = string.Empty;
+
+    private void SubmitStudent()
+    {
+        Message = $"Submitted : {student.Name} | {student.Age} | {student.Email}";
+    }
+}

@@ -1,0 +1,26 @@
+@page "/onewaydatabinding"
+
+<PageTitle>One Way Data Binding</PageTitle>
+
+
+<h1>One Way Data Binding</h1>
+
+
+<section>
+    <h3>Pass Data to child component</h3>
+    <StudentSummary StudentName="@studentName" Course="@course" Score="@score"></StudentSummary>
+    <small>The parent supply values and child displays them</small>
+</section>
+
+<section>
+    <p>Result : @studentStatus</p>
+</section>
+
+@code{
+    private string studentName = "Sahil Patil";
+    private string course = "ABC";
+    private int score = 94;
+
+
+    private string studentStatus => score > 60 ? "Pass" : "Fail";
+}

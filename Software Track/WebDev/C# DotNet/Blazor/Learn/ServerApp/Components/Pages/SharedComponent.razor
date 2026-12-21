@@ -1,0 +1,21 @@
+@page "/shared-component"
+@using ServerApp.Models
+@using ServerApp.Services
+
+<PageTitle>Shared Component</PageTitle>
+
+<h1>Shared Component</h1>
+
+<section>
+    <h1>Binding using For each</h1>
+    <div>
+        @foreach(var employee in Employees)
+        {
+            <ServerApp.Shared.EmployeeCard Employee="employee"></ServerApp.Shared.EmployeeCard>
+        }
+    </div>
+</section>
+
+@code{
+    private List<Employee> Employees = EmployeeData.GetEmployees();
+}

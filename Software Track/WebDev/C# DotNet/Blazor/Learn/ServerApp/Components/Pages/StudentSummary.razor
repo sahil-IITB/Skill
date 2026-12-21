@@ -1,0 +1,15 @@
+<h3>Student Summary</h3>
+
+
+<p><strong>Name :</strong> @StudentName</p>
+<p><strong>Course :</strong> @Course</p>
+<p><strong>Score :</strong> @Score / 100</p>
+
+@code{
+    [Parameter]
+    public string? StudentName {get; set;}
+    [Parameter]
+    public string? Course {get; set;}
+    [Parameter]
+    public int Score {get; set;}
+}

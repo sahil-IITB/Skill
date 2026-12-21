@@ -1,0 +1,70 @@
+@page "/twowaydatabinding"
+
+<PageTitle>Two Way Data Binding</PageTitle>
+
+
+<h1>Two Way Data Binding</h1>
+
+<section>
+    <h2>Text Input</h2>
+    <label for="studentName">Student Name : </label>
+    <input id="studentName" @bind="studentName" @bind:event="oninput">
+    <p><strong>Name : </strong>@studentName</p>
+</section>
+
+<section>
+    <h2>Number Input</h2>
+    <label for="age">Age : </label>
+    <input for="age" @bind="age" type="number" @bind:event="oninput">
+    <p><strong>Age : </strong>@age</p>
+</section>
+
+<section>
+    <h2>Text Input</h2>
+    <label for="comments">Comments : </label>
+    <textarea id="comments" @bind="comments" @bind:event="oninput"></textarea> <br>
+    <p><strong>Comments :</strong>@comments</p>
+</section>
+
+<section>
+    <h2>Update on every keystroke</h2>
+    <label for="liveText">Enter Text : </label>
+    <input for="liveText" @bind="liveText" @bind:event="oninput">
+    <p><strong>Live Preview : </strong>@liveText</p>
+</section>
+
+
+<section>
+    <h2>CheckBok Data Binding</h2>
+
+    <label>
+        <input type="checkbox" @bind="isEnrolled">
+        Enrolled in course
+    </label>
+
+    <p><strong>Enrollment Status : </strong>@(isEnrolled ? "Enrolled" : "Not Enrolled")</p>
+</section>
+
+<section>
+    <h2>DropDown Data Binding</h2>
+
+    <label for="selectedCourse">Select Course : </label>
+    <select id="selectedCourse" @bind="selectedCourse">
+        <option value="">--Select Course--</option>
+        <option value="Blazor">Blazor</option>
+        <option value="ASP .Net Core">ASP .Net Core</option>
+        <option value="C#">C#</option>
+    </select>
+
+    <p><strong>Selected Course : </strong>@selectedCourse</p>
+</section>
+
+@code{
+    private string studentName = "Sahil Patil";
+    private int age = 24;
+    private string comments = "hsdfjdf";
+    private bool isEnrolled = true;
+    private string selectedCourse = "Blazor";
+    private string liveText = "";
+
+}

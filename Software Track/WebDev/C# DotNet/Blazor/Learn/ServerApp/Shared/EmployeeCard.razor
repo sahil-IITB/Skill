@@ -1,0 +1,14 @@
+@using ServerApp.Models
+<h3>@Employee.Name</h3>
+
+<p>Active : @(Employee.IsActive ? "Active" : "Inactive")</p>
+<p>ID : @Employee.ID</p>
+<p>Role : @Employee.Role</p>
+<p>Department : @Employee.Department</p>
+<p>Salary : @Employee.Salary</p>
+<p>Joining Date : @Employee.JoiningDate</p>
+
+@code{
+    [Parameter]
+    public Employee Employee {get; set;}
+}
