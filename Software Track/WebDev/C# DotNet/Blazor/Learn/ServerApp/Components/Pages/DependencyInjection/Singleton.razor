@@ -1,0 +1,40 @@
+@page "/service-scope"
+@using ServerApp.Services
+
+@inject SingletonService singletonService
+@inject ICounterService counterService
+
+<PageTitle>Service Scope</PageTitle>
+
+<p>Singleton Counter Value : @_currentCounter</p>
+<button @onclick="IncrementCounter">Increment</button>
+<button @onclick="ReadCounter">Read Counter</button>
+
+<p>Scoped Counter : @counterService.Count</p>
+<button @onclick="ScopedIncrement">Increment</button>
+
+@code{
+    private int _currentCounter;
+    private int _scopeCounter;
+
+    protected override void OnInitialized()
+    {
+        base.OnInitialized();
+        _currentCounter = singletonService.GetCount();
+    }
+
+    private void IncrementCounter()
+    {
+        _currentCounter = singletonService.Increment();
+    }
+
+    private void ReadCounter()
+    {
+        _currentCounter = singletonService.GetCount();
+    }
+
+    private void ScopedIncrement()
+    {
+        counterService.Increment();
+    }
+}

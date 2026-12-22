@@ -1,10 +1,16 @@
 using ServerApp.Components;
+using ServerApp.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
+
+builder.Services.AddScoped<IGreetingService, GreetingService>();
+
+builder.Services.AddSingleton<SingletonService>();
+builder.Services.AddScoped<ICounterService, CounterService>();
 
 var app = builder.Build();
 

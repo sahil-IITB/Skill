@@ -1,0 +1,26 @@
+@inherits LayoutComponentBase
+
+<div>
+    <header>
+        <div>
+            <h2>Academy Administration</h2>
+            <small>Admin Control Panel</small>
+        </div>
+        <span>Signed as: Administrator</span>
+    </header>
+
+    <div>
+        <h3>Admin Menu</h3>
+        <NavLink href="" Match="NavLinkMatch.All">Dashboard</NavLink>
+        <NavLink href="">Reports</NavLink>
+        <NavLink href="">Learner List</NavLink>
+    </div>
+
+    <main>
+        @Body
+    </main>
+
+    <footer>
+        Administrator Area
+    </footer>
+</div>

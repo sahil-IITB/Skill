@@ -1,0 +1,29 @@
+@page "/greeting"
+@using ServerApp.Services
+
+@inject IGreetingService GreetingService
+
+
+<PageTitle>Welcome Page</PageTitle>
+
+
+<h1>Hello</h1>
+
+
+<div>
+    <label for="name">Enter Your Name : </label>
+    <input type="text" id="name" @bind="name">
+    <button @onclick="ShowGreeting">Say Hello</button>
+</div>
+
+<p>@message</p>
+
+@code{
+    private string name = string.Empty;
+    private string message = string.Empty;
+
+    private void ShowGreeting()
+    {
+        message = GreetingService.GetGreeting(name);
+    }
+}

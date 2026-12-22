@@ -27,92 +27,112 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9BcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/AboutUs.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BYm91dFVzLnJhem9y
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Layout/AdminLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvQWRtaW5MYXlvdXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentReference.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRSZWZlcmVuY2UucmF6b3I=
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Admin/Dashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BZG1pbi9EYXNoYm9hcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Admin/Reports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BZG1pbi9SZXBvcnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentsManagement/CounterPanel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRzTWFuYWdlbWVudC9Db3VudGVyUGFuZWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentsManagement/CustomCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRzTWFuYWdlbWVudC9DdXN0b21DYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentsManagement/Lifecycle.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRzTWFuYWdlbWVudC9MaWZlY3ljbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentsManagement/Product.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRzTWFuYWdlbWVudC9Qcm9kdWN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ComponentsManagement/SharedComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21wb25lbnRzTWFuYWdlbWVudC9TaGFyZWRDb21wb25lbnQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Counter.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db3VudGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/CounterPanel.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db3VudGVyUGFuZWwucmF6b3I=
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DataBinding/ComponentReference.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EYXRhQmluZGluZy9Db21wb25lbnRSZWZlcmVuY2UucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/CustomCard.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9DdXN0b21DYXJkLnJhem9y
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DataBinding/ModelBinding.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EYXRhQmluZGluZy9Nb2RlbEJpbmRpbmcucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EmployeeDetails.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FbXBsb3llZURldGFpbHMucmF6b3I=
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DataBinding/OneWayDataBinding.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EYXRhQmluZGluZy9PbmVXYXlEYXRhQmluZGluZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DataBinding/StudentSummary.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EYXRhQmluZGluZy9TdHVkZW50U3VtbWFyeS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DataBinding/TwoWayDataBinding.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EYXRhQmluZGluZy9Ud29XYXlEYXRhQmluZGluZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DependencyInjection/Greeting.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EZXBlbmRlbmN5SW5qZWN0aW9uL0dyZWV0aW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/DependencyInjection/Singleton.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9EZXBlbmRlbmN5SW5qZWN0aW9uL1NpbmdsZXRvbi5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FcnJvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventCallback.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FdmVudENhbGxiYWNrLnJhem9y
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventHandling/EventCallback.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FdmVudEhhbmRsaW5nL0V2ZW50Q2FsbGJhY2sucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventHandles.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FdmVudEhhbmRsZXMucmF6b3I=
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/EventHandling/EventHandles.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FdmVudEhhbmRsaW5nL0V2ZW50SGFuZGxlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Forms/StudentRegistrationFrom.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Gb3Jtcy9TdHVkZW50UmVnaXN0cmF0aW9uRnJvbS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ib21lLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Lifecycle.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9MaWZlY3ljbGUucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Login.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Mb2dpbi5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/ModelBinding.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Nb2RlbEJpbmRpbmcucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/NotFound.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ob3RGb3VuZC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/OneWayDataBinding.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9PbmVXYXlEYXRhQmluZGluZy5yYXpvcg==
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Routing/AboutUs.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0aW5nL0Fib3V0VXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Product.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Qcm9kdWN0LnJhem9y
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Routing/EmployeeDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0aW5nL0VtcGxveWVlRGV0YWlscy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/RouterParameter.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0ZXJQYXJhbWV0ZXIucmF6b3I=
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Routing/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0aW5nL0xvZ2luLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/RouterParameterQuery.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0ZXJQYXJhbWV0ZXJRdWVyeS5yYXpvcg==
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Routing/RouterParameter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0aW5nL1JvdXRlclBhcmFtZXRlci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/SharedComponent.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9TaGFyZWRDb21wb25lbnQucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/StudentRegistrationFrom.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9TdHVkZW50UmVnaXN0cmF0aW9uRnJvbS5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/StudentSummary.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9TdHVkZW50U3VtbWFyeS5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/TwoWayDataBinding.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ud29XYXlEYXRhQmluZGluZy5yYXpvcg==
+[/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Routing/RouterParameterQuery.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Sb3V0aW5nL1JvdXRlclBhcmFtZXRlclF1ZXJ5LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/sahil/Skill/Software Track/WebDev/C\# DotNet/Blazor/Learn/ServerApp/Components/Pages/Weather.razor]
