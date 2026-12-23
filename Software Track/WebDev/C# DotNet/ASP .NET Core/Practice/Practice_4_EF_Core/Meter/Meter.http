@@ -1,0 +1,66 @@
+@Meter_HostAddress = http://localhost:5065
+@meters = {{Meter_HostAddress}}/api/Meter
+# Replace this placeholder with the new test meter's ID after step 3.
+@meterId = TEST_METER_ID
+
+### 1. Check database connection (200 connected, 503 unavailable)
+GET {{Meter_HostAddress}}/api/Connection
+
+### 2. Create a test meter (201, empty response)
+POST {{meters}}
+Content-Type: application/json
+
+{
+  "serialNumber": "TEST-METER-001",
+  "currentReading": 125.75,
+  "createdAt": "2026-12-23T08:00:00Z",
+  "location": "Ground floor"
+}
+
+### 3. List meters (200, or 404 if empty)
+# Find TEST-METER-001 and copy its id into @meterId above.
+GET {{meters}}
+Accept: application/json
+
+### 4. Check the selected meter before editing (200)
+GET {{meters}}/1
+Accept: application/json
+
+### 5. Update only the location (204)
+PUT {{meters}}/1
+Content-Type: application/json
+
+{
+  "location": "First floor"
+}
+
+### 6. Verify location is First floor and reading is still 125.75 (200)
+GET {{meters}}/1
+Accept: application/json
+
+### 7. Delete the test meter (204)
+DELETE {{meters}}/1
+
+### 8. Fetch the deleted meter (404)
+GET {{meters}}/1
+
+### 9. Update the deleted meter (404)
+PUT {{meters}}/1
+Content-Type: application/json
+
+{
+  "location": "Second floor"
+}
+
+### 10. Delete the same meter again (404)
+DELETE {{meters}}/1
+
+### 11. Reject a nonnumeric reading (400)
+POST {{meters}}
+Content-Type: application/json
+
+{
+  "serialNumber": "TEST-INVALID",
+  "currentReading": "invalid"
+}
+
