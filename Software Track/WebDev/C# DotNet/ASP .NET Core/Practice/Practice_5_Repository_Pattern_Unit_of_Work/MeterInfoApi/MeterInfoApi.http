@@ -1,0 +1,73 @@
+@MeterInfoApi_HostAddress = http://localhost:5286
+@meters = {{MeterInfoApi_HostAddress}}/api/MeterInfo
+@logs = {{MeterInfoApi_HostAddress}}/api/CommandLog/logs
+
+# VS Code REST Client: run in order against a test database.
+# Find the new meter by its returned id in each collection response.
+
+### 1. Create an active meter — 201. Rerun if the random number conflicts.
+# @name createMeter
+POST {{meters}}
+Content-Type: application/json
+
+{
+  "meterNumber": "T{{$randomInt 100000 999999}}",
+  "location": "Test Lab",
+  "status": 0
+}
+
+### 2. Retrieve the created meter — 200, location Test Lab
+@meterId = {{createMeter.response.body.$.id}}
+GET {{meters}}/{{meterId}}
+
+### 3. Empty summary — 200, all three counts zero, lastCommandDate null
+GET {{meters}}/summary
+
+### 4. Eager loading — 200, meter included with commandLogs []
+GET {{meters}}/eager-loading
+
+### 5. Completed command — 201
+POST {{logs}}
+Content-Type: application/json
+
+{
+  "meterInfoId": {{meterId}},
+  "command": "Read voltage",
+  "status": 0
+}
+
+### 6. Failed command — 201
+POST {{logs}}
+Content-Type: application/json
+
+{
+  "meterInfoId": {{meterId}},
+  "command": "Reset meter",
+  "status": 1
+}
+
+### 7. Invalid status — 400, no additional log
+POST {{logs}}
+Content-Type: application/json
+
+{
+  "meterInfoId": {{meterId}},
+  "command": "Invalid status test",
+  "status": 99
+}
+
+### 8. Meter history — 200, two logs. Compare their createdAt values below.
+GET {{logs}}/{{meterId}}
+
+### 9. Summary — 200, total 2, completed 1, failed 1, lastCommandDate equals latest createdAt
+GET {{meters}}/summary
+
+### 10. Eager loading — 200, both commands from step 8 in commandLogs
+# Check the API console for the generated SQL and the two loaded commands.
+GET {{meters}}/eager-loading
+
+### 11. Optional cleanup — 204, deletes the test meter and its dependent logs
+DELETE {{meters}}/{{meterId}}
+
+### 12. After cleanup — 404
+GET {{meters}}/{{meterId}}
